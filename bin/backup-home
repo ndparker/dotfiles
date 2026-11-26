@@ -8,6 +8,7 @@ chmod 700 ~/backup/"${host}"
 cp -p ~/.bash_history ~/backup/"${host}"/.bash_history."$(date +%Y-%m-%d-%H%M%S)"
 sync=(
     accounts
+    accounts.*
     bin
     snap
     .aws
@@ -21,8 +22,7 @@ sync=(
     .fonts
     .git
     .gitconfig
-    .gitconfig-ndparker
-    .gitconfig-work
+    .gitconfig-*
     .gnupg
     .gtkrc-2.0
     .gvimrc
@@ -37,6 +37,7 @@ sync=(
     .subversion
     .vim
     .vimrc
+    .gvimrc
 )
 for file in "${sync[@]}"; do
     if [ -d ~/"${file}" ]; then
