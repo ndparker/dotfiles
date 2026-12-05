@@ -300,3 +300,7 @@ project313() {
 project314() {
     _project 3.14 "${1}" "${2:-${default_project_owner}}" "${3:-${default_project_base}}"
 }
+
+project315() {
+    _project 3.15 "${1}" "${2:-${default_project_owner}}" "${3:-${default_project_base}}"
+}
